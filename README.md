@@ -52,7 +52,7 @@ SESSION_SECRET=your_cryptographic_session_secret_here
 ```
 
 ### 4. Boot the Application
-# Start the local server
+Start the local server
 ```bash
 npm start
 ```
