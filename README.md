@@ -40,6 +40,7 @@ Ensure you have [Node.js](https://nodejs.org/) and a [MongoDB Atlas](https://www
 git clone [https://github.com/soheibkaddouri/secure-todo-node-mongodb.git](https://github.com/soheibkaddouri/secure-todo-node-mongodb.git)
 cd secure-todo-node-mongodb
 npm install
+```
 
 # 3. Environment Variable Configuration
 Create a `.env` file in the root directory of the project and populate it with your environment parameters (Refer to `.env.example` for reference):
@@ -51,7 +52,6 @@ SESSION_SECRET=your_cryptographic_session_secret_here
 ```
 
 # 4. Boot the Application
-## Bash
 ```bash
 # Start the local server
 npm start
