@@ -1,0 +1,38 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Result</title>
+    <link rel="stylesheet" href="/static/stylesheets/style.css" type="text/css">
+</head>
+<body>
+<div class="todo-container">
+    <h2>Login Result</h2>
+
+    <ul class="todo-list">
+        <li class="todo-list-item">
+
+            <% if (!user) { %>
+                <div class="todo-list-item-name">
+                    No user found with that email address.
+                </div>
+
+            <% } else if (user.password !== password) { %>
+                <div class="todo-list-item-name">
+                    Password not matching.
+                </div>
+
+            <% } else { %>
+                <div class="todo-list-item-name">
+                    Welcome <%= user.firstname %>!
+                </div>
+                <a href="/list" class="edit">Go to your To‑Do List</a>
+            <% } %>
+
+            <a href="/login" class="cancel">Back to Login</a>
+        </li>
+    </ul>
+
+</div>
+</body>
+</html>
+
