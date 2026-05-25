@@ -42,7 +42,7 @@ cd secure-todo-node-mongodb
 npm install
 ```
 
-# 3. Environment Variable Configuration
+### 3. Environment Variable Configuration
 Create a `.env` file in the root directory of the project and populate it with your environment parameters (Refer to `.env.example` for reference):
 
 ```plaintext
@@ -51,16 +51,16 @@ DB_CONNECT=your_mongodb_connection_string_here
 SESSION_SECRET=your_cryptographic_session_secret_here
 ```
 
-# 4. Boot the Application
-```bash
+### 4. Boot the Application
 # Start the local server
+```bash
 npm start
 ```
 Once initialized, navigate to [http://localhost:3000](http://localhost:3000) inside your browser to interact with the application.
 
 ---
 
-## 🚀 Push the README to GitHub
+#### 🚀 Push the README to GitHub
 Now that your repository is online, you can commit and push this README straight to your profile. Run these commands in your command prompt:
 
 ```cmd
